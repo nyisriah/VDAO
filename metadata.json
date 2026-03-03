@@ -1,0 +1,7 @@
+{
+  "name": "Villadao.id",
+  "description": "Enterprise-grade decentralized villa booking platform with TON wallet integration and secure payments.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
